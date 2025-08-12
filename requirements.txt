@@ -1,0 +1,88 @@
+# BugBountyPy - Dependências Python
+# Instale com: pip install -r requirements.txt
+
+# Interface e cores
+colorama>=0.4.4
+
+# Requisições HTTP
+requests>=2.25.1
+
+# Parsing HTML/XML
+beautifulsoup4>=4.9.3
+lxml>=4.6.3
+
+# SSL/TLS e criptografia
+pyOpenSSL>=25.1.0
+cryptography>=41.0.5
+
+# DNS e rede
+dnspython>=2.1.0
+
+# Templates e relatórios
+jinja2>=3.0.0
+
+# Configuração YAML
+pyyaml>=5.4.1
+
+# Informações do sistema
+psutil>=5.8.0
+
+# Manipulação de datas
+python-dateutil>=2.8.2
+
+# Análise de URLs
+url-normalize>=1.4.3
+
+# User-Agent aleatório
+fake-useragent>=1.1.1
+
+# Validação de certificados
+certifi>=2021.5.25
+
+# Argumentos de linha de comando (built-in no Python 3.2+)
+# argparse
+
+# Processamento JSON (built-in)
+# json
+
+# Sistema operacional (built-in)
+# os
+
+# Subprocessos (built-in)
+# subprocess
+
+# Expressões regulares (built-in)
+# re
+
+# Logging (built-in)
+# logging
+
+# Pathlib (built-in no Python 3.4+)
+# pathlib
+
+# Threading (built-in)
+# threading
+
+# Time (built-in)
+# time
+
+# Datetime (built-in)
+# datetime
+
+# Shutil (built-in)
+# shutil
+
+# Glob (built-in)
+# glob
+
+# Base64 (built-in)
+# base64
+
+# UUID (built-in)
+# uuid
+
+# Platform (built-in)
+# platform
+
+# Sys (built-in)
+# sys

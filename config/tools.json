@@ -1,0 +1,464 @@
+{
+  "categories": {
+    "subdomain_enumeration": {
+      "name": "Enumeração de Subdomínios",
+      "description": "Ferramentas para descoberta de subdomínios",
+      "tools": {
+        "sublist3r": {
+          "name": "Sublist3r",
+          "description": "Ferramenta para enumeração de subdomínios usando múltiplas fontes",
+          "language": "python",
+          "repository": "https://github.com/aboul3la/Sublist3r.git",
+          "install_method": "git_clone",
+          "dependencies": ["requests", "dnspython", "argparse"],
+          "install_commands": [
+            "pip install -r requirements.txt"
+          ],
+          "executable": "python sublist3r.py",
+          "command_template": "python sublist3r.py -d {target} -o {output_file}",
+          "output_parser": "sublist3r",
+          "timeout": 300,
+          "category": "subdomain_enumeration"
+        },
+        "dnscan": {
+          "name": "DNScan",
+          "description": "Scanner de DNS rápido para descoberta de subdomínios",
+          "language": "python",
+          "repository": "https://github.com/rbsec/dnscan.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "python dnscan.py",
+          "command_template": "python dnscan.py -d {target} -o {output_file}",
+          "output_parser": "dnscan",
+          "timeout": 300,
+          "category": "subdomain_enumeration"
+        },
+        "knockpy": {
+          "name": "KnockPy",
+          "description": "Ferramenta para enumeração de subdomínios via bruteforce",
+          "language": "python",
+          "repository": "https://github.com/guelfoweb/knock.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [
+            "pip install -r requirements.txt"
+          ],
+          "executable": "python knockpy.py",
+          "command_template": "python knockpy.py {target} -o {output_file}",
+          "output_parser": "knockpy",
+          "timeout": 600,
+          "category": "subdomain_enumeration"
+        }
+      }
+    },
+    "port_scanning": {
+      "name": "Varredura de Portas",
+      "description": "Ferramentas para descoberta de portas abertas",
+      "tools": {
+        "nmap": {
+          "name": "Nmap",
+          "description": "Scanner de rede e auditoria de segurança",
+          "language": "c",
+          "repository": null,
+          "install_method": "binary_download",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "nmap",
+          "command_template": "nmap -sS -sV -O -A -T4 -oX {output_file} {target}",
+          "output_parser": "nmap_xml",
+          "timeout": 1800,
+          "category": "port_scanning"
+        },
+        "masscan": {
+          "name": "Masscan",
+          "description": "Scanner de portas de alta velocidade",
+          "language": "c",
+          "repository": "https://github.com/robertdavidgraham/masscan.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [
+            "make"
+          ],
+          "executable": "masscan",
+          "command_template": "masscan -p1-65535 --rate=1000 -oX {output_file} {target}",
+          "output_parser": "masscan_xml",
+          "timeout": 900,
+          "category": "port_scanning"
+        }
+      }
+    },
+    "directory_enumeration": {
+      "name": "Enumeração de Diretórios",
+      "description": "Ferramentas para descoberta de diretórios e arquivos",
+      "tools": {
+        "dirsearch": {
+          "name": "DirSearch",
+          "description": "Ferramenta avançada para busca de diretórios e arquivos",
+          "language": "python",
+          "repository": "https://github.com/maurosoria/dirsearch.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [
+            "pip install -r requirements.txt"
+          ],
+          "executable": "python dirsearch.py",
+          "command_template": "python dirsearch.py -u {target} -e php,html,js,txt -o {output_file} --format=json",
+          "output_parser": "dirsearch_json",
+          "timeout": 600,
+          "category": "directory_enumeration"
+        },
+        "dirb": {
+          "name": "DIRB",
+          "description": "Scanner de conteúdo web",
+          "language": "c",
+          "repository": null,
+          "install_method": "binary_download",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "dirb",
+          "command_template": "dirb {target} {wordlist} -o {output_file}",
+          "output_parser": "dirb",
+          "timeout": 600,
+          "category": "directory_enumeration"
+        }
+      }
+    },
+    "vulnerability_scanning": {
+      "name": "Varredura de Vulnerabilidades",
+      "description": "Ferramentas para detecção de vulnerabilidades",
+      "tools": {
+        "wfuzz": {
+          "name": "Wfuzz",
+          "description": "Fuzzer de aplicações web",
+          "language": "python",
+          "repository": "https://github.com/xmendez/wfuzz.git",
+          "install_method": "pip_install",
+          "dependencies": ["wfuzz"],
+          "install_commands": [
+            "pip install wfuzz"
+          ],
+          "executable": "wfuzz",
+          "command_template": "wfuzz -c -z file,{wordlist} --hc 404 {target}/FUZZ",
+          "output_parser": "wfuzz",
+          "timeout": 900,
+          "category": "vulnerability_scanning"
+        },
+        "xray": {
+          "name": "Xray",
+          "description": "Scanner de vulnerabilidades web passivo",
+          "language": "go",
+          "repository": "https://github.com/chaitin/xray.git",
+          "install_method": "binary_download",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "xray",
+          "command_template": "xray webscan --basic-crawler {target} --html-output {output_file}",
+          "output_parser": "xray",
+          "timeout": 1200,
+          "category": "vulnerability_scanning"
+        },
+        "changeme": {
+          "name": "ChangeMe",
+          "description": "Scanner de credenciais padrão",
+          "language": "python",
+          "repository": "https://github.com/ztgrace/changeme.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [
+            "pip install -r requirements.txt"
+          ],
+          "executable": "python changeme.py",
+          "command_template": "python changeme.py --target {target} -o {output_file}",
+          "output_parser": "changeme",
+          "timeout": 600,
+          "category": "vulnerability_scanning"
+        }
+      }
+    },
+    "cve_exploitation": {
+      "name": "Exploração de CVEs",
+      "description": "Ferramentas para exploração de vulnerabilidades conhecidas",
+      "tools": {
+        "follina": {
+          "name": "Follina CVE-2022-30190",
+          "description": "Exploit para vulnerabilidade Follina no Microsoft Office",
+          "language": "python",
+          "repository": "https://github.com/JohnHammond/msdt-follina.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "python follina.py",
+          "command_template": "python follina.py --target {target} --output {output_file}",
+          "output_parser": "follina",
+          "timeout": 300,
+          "category": "cve_exploitation"
+        },
+        "log4shell": {
+          "name": "Log4Shell CVE-2021-44228",
+          "description": "Exploit para vulnerabilidade Log4Shell",
+          "language": "python",
+          "repository": "https://github.com/kozmer/log4j-shell-poc.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "python poc.py",
+          "command_template": "python poc.py --target {target} --output {output_file}",
+          "output_parser": "cve_generic",
+          "timeout": 300,
+          "category": "cve_exploitation"
+        },
+        "spring4shell": {
+          "name": "Spring4Shell CVE-2022-22965",
+          "description": "Exploit para vulnerabilidade Spring4Shell",
+          "language": "python",
+          "repository": "https://github.com/TheGejr/SpringShell.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "python exploit.py",
+          "command_template": "python exploit.py --url {target} --output {output_file}",
+          "output_parser": "cve_generic",
+          "timeout": 300,
+          "category": "cve_exploitation"
+        }
+      }
+    },
+    "web_application": {
+      "name": "Aplicações Web",
+      "description": "Ferramentas específicas para testes em aplicações web",
+      "tools": {
+        "sqlmap": {
+          "name": "SQLMap",
+          "description": "Ferramenta automática para detecção e exploração de SQL injection",
+          "language": "python",
+          "repository": "https://github.com/sqlmapproject/sqlmap.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "python sqlmap.py",
+          "command_template": "python sqlmap.py -u {target} --batch --output-dir={output_dir}",
+          "output_parser": "generic",
+          "timeout": 1800,
+          "category": "web_application"
+        },
+        "xsser": {
+          "name": "XSSer",
+          "description": "Framework automático para detecção e exploração de XSS",
+          "language": "python",
+          "repository": "https://github.com/epsylon/xsser.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "python xsser.py",
+          "command_template": "python xsser.py -u {target} --auto --Fp --output {output_file}",
+          "output_parser": "generic",
+          "timeout": 900,
+          "category": "web_application"
+        }
+      }
+    },
+    "network_analysis": {
+      "name": "Análise de Rede",
+      "description": "Ferramentas para análise e monitoramento de rede",
+      "tools": {
+        "wireshark": {
+          "name": "Wireshark",
+          "description": "Analisador de protocolos de rede",
+          "language": "c",
+          "repository": null,
+          "install_method": "binary_download",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "tshark",
+          "command_template": "tshark -i any -w {output_file} -c 1000",
+          "output_parser": "generic",
+          "timeout": 300,
+          "category": "network_analysis"
+        },
+        "tcpdump": {
+          "name": "TCPDump",
+          "description": "Analisador de pacotes de linha de comando",
+          "language": "c",
+          "repository": null,
+          "install_method": "binary_download",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "tcpdump",
+          "command_template": "tcpdump -i any -w {output_file} -c 100",
+          "output_parser": "generic",
+          "timeout": 300,
+          "category": "network_analysis"
+        }
+      }
+    },
+    "mobile_security": {
+      "name": "Segurança Mobile",
+      "description": "Ferramentas para testes de segurança em aplicações móveis",
+      "tools": {
+        "mobsf": {
+          "name": "Mobile Security Framework",
+          "description": "Framework para análise de segurança de aplicações móveis",
+          "language": "python",
+          "repository": "https://github.com/MobSF/Mobile-Security-Framework-MobSF.git",
+          "install_method": "git_clone",
+          "dependencies": [],
+          "install_commands": [
+            "pip install -r requirements.txt"
+          ],
+          "executable": "python manage.py",
+          "command_template": "python manage.py runserver 0.0.0.0:8000",
+          "output_parser": "generic",
+          "timeout": 1800,
+          "category": "mobile_security"
+        },
+        "apktool": {
+          "name": "APKTool",
+          "description": "Ferramenta para engenharia reversa de aplicações Android",
+          "language": "java",
+          "repository": null,
+          "install_method": "binary_download",
+          "dependencies": [],
+          "install_commands": [],
+          "executable": "apktool",
+          "command_template": "apktool d {target} -o {output_dir}",
+          "output_parser": "generic",
+          "timeout": 600,
+          "category": "mobile_security"
+        }
+      }
+    }
+  },
+  "wordlists": {
+    "common_directories": {
+      "name": "Diretórios Comuns",
+      "filename": "common_directories.txt",
+      "description": "Lista de diretórios comuns para bruteforce",
+      "entries": [
+        "admin", "administrator", "login", "wp-admin", "wp-login",
+        "dashboard", "panel", "control", "cpanel", "phpmyadmin",
+        "backup", "backups", "old", "temp", "tmp", "test",
+        "dev", "development", "staging", "api", "v1", "v2",
+        "uploads", "files", "images", "css", "js", "assets",
+        "config", "configuration", "settings", "setup", "install"
+      ]
+    },
+    "common_files": {
+      "name": "Arquivos Comuns",
+      "filename": "common_files.txt",
+      "description": "Lista de arquivos comuns para bruteforce",
+      "entries": [
+        "index.php", "index.html", "index.htm", "default.php",
+        "config.php", "configuration.php", "settings.php",
+        "wp-config.php", "database.php", "db.php", "connect.php",
+        "robots.txt", "sitemap.xml", ".htaccess", "web.config",
+        "readme.txt", "README.md", "changelog.txt", "version.txt",
+        "phpinfo.php", "info.php", "test.php", "debug.php",
+        "backup.sql", "dump.sql", "database.sql", "db.sql"
+      ]
+    },
+    "subdomain_bruteforce": {
+      "name": "Subdomínios para Bruteforce",
+      "filename": "subdomain_bruteforce.txt",
+      "description": "Lista de subdomínios comuns para bruteforce",
+      "entries": [
+        "www", "mail", "ftp", "localhost", "webmail", "smtp",
+        "pop", "ns1", "ns2", "ns3", "test", "blog", "pop3",
+        "dev", "www2", "admin", "forum", "news", "vpn",
+        "ns", "dns", "search", "api", "beta", "stage",
+        "staging", "app", "apps", "secure", "support", "help",
+        "m", "mobile", "shop", "store", "cdn", "media",
+        "static", "assets", "img", "images", "upload", "uploads"
+      ]
+    }
+  },
+  "scan_profiles": {
+    "quick": {
+      "name": "Scan Rápido",
+      "description": "Scan básico e rápido para reconhecimento inicial",
+      "phases": [
+        {
+          "name": "subdomain_enumeration",
+          "tools": ["sublist3r"],
+          "parallel": false
+        },
+        {
+          "name": "port_scanning",
+          "tools": ["nmap"],
+          "parallel": false
+        }
+      ],
+      "timeout": 900
+    },
+    "comprehensive": {
+      "name": "Scan Abrangente",
+      "description": "Scan completo com todas as ferramentas disponíveis",
+      "phases": [
+        {
+          "name": "subdomain_enumeration",
+          "tools": ["sublist3r", "dnscan", "knockpy"],
+          "parallel": true
+        },
+        {
+          "name": "port_scanning",
+          "tools": ["nmap", "masscan"],
+          "parallel": true
+        },
+        {
+          "name": "directory_enumeration",
+          "tools": ["dirsearch", "dirb"],
+          "parallel": true
+        },
+        {
+          "name": "vulnerability_scanning",
+          "tools": ["wfuzz", "xray", "changeme"],
+          "parallel": true
+        },
+        {
+          "name": "cve_exploitation",
+          "tools": ["follina", "log4shell", "spring4shell"],
+          "parallel": false
+        }
+      ],
+      "timeout": 7200
+    },
+    "web_focused": {
+      "name": "Foco em Web",
+      "description": "Scan focado em aplicações web",
+      "phases": [
+        {
+          "name": "subdomain_enumeration",
+          "tools": ["sublist3r"],
+          "parallel": false
+        },
+        {
+          "name": "directory_enumeration",
+          "tools": ["dirsearch"],
+          "parallel": false
+        },
+        {
+          "name": "web_application",
+          "tools": ["sqlmap", "xsser"],
+          "parallel": true
+        },
+        {
+          "name": "vulnerability_scanning",
+          "tools": ["wfuzz", "xray"],
+          "parallel": true
+        }
+      ],
+      "timeout": 3600
+    }
+  },
+  "settings": {
+    "default_timeout": 600,
+    "max_parallel_tools": 3,
+    "output_formats": ["json", "xml", "txt", "html"],
+    "log_level": "info",
+    "auto_install_tools": true,
+    "update_tools_on_startup": false,
+    "cleanup_temp_files": true,
+    "max_log_size_mb": 100,
+    "backup_results": true
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "system": {
+    "name": "BugBountyPy",
+    "version": "1.0.0",
+    "description": "bugbount automation tool",
+    "author": "GatoVerde",
+    "license": "MIT"
+  },
+  "directories": {
+    "tools_dir": "tools",
+    "results_dir": "results",
+    "logs_dir": "logs",
+    "wordlists_dir": "wordlists",
+    "config_dir": "config",
+    "temp_dir": "temp"
+  },
+  "logging": {
+    "level": "INFO",
+    "max_file_size_mb": 10,
+    "backup_count": 5,
+    "log_to_console": true,
+    "log_to_file": true,
+    "detailed_logging": true
+  },
+  "execution": {
+    "default_timeout": 600,
+    "max_parallel_processes": 3,
+    "retry_attempts": 2,
+    "retry_delay": 5,
+    "kill_on_timeout": true,
+    "capture_stderr": true
+  },
+  "output": {
+    "default_format": "json",
+    "supported_formats": ["json", "xml", "txt", "html", "csv"],
+    "timestamp_format": "%Y%m%d_%H%M%S",
+    "compress_results": false,
+    "auto_cleanup": true,
+    "cleanup_days": 30
+  },
+  "network": {
+    "user_agent": "BugBountyPy/1.0 (Security Scanner)",
+    "request_timeout": 30,
+    "max_redirects": 5,
+    "verify_ssl": false,
+    "proxy": null,
+    "rate_limit": 10
+  },
+  "security": {
+    "sandbox_mode": false,
+    "allowed_targets": [],
+    "blocked_targets": [
+      "localhost",
+      "127.0.0.1",
+      "0.0.0.0",
+      "::1",
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16"
+    ],
+    "require_confirmation": true,
+    "max_scan_duration": 7200
+  },
+  "reporting": {
+    "auto_generate": true,
+    "include_screenshots": false,
+    "include_raw_output": true,
+    "template": "default",
+    "export_formats": ["html", "pdf", "json"],
+    "severity_levels": {
+      "critical": "#FF0000",
+      "high": "#FF6600",
+      "medium": "#FFCC00",
+      "low": "#00FF00",
+      "info": "#0066FF"
+    }
+  },
+  "tools": {
+    "auto_install": true,
+    "auto_update": false,
+    "install_directory": "tools",
+    "check_dependencies": true,
+    "parallel_installation": false,
+    "installation_timeout": 1800
+  },
+  "wordlists": {
+    "auto_generate": true,
+    "custom_wordlists": [],
+    "merge_wordlists": true,
+    "max_wordlist_size": 100000,
+    "default_wordlist": "common_directories"
+  },
+  "performance": {
+    "memory_limit_mb": 2048,
+    "cpu_limit_percent": 80,
+    "disk_space_limit_gb": 10,
+    "monitor_resources": true,
+    "auto_throttle": true
+  },
+  "notifications": {
+    "enabled": false,
+    "email": {
+      "enabled": false,
+      "smtp_server": null,
+      "smtp_port": 587,
+      "username": null,
+      "password": null,
+      "recipients": []
+    },
+    "webhook": {
+      "enabled": false,
+      "url": null,
+      "headers": {},
+      "events": ["scan_complete", "vulnerability_found", "error"]
+    }
+  },
+  "ui": {
+    "theme": "dark",
+    "colors": {
+      "primary": "cyan",
+      "secondary": "magenta",
+      "success": "green",
+      "error": "red",
+      "warning": "yellow",
+      "info": "blue"
+    },
+    "show_banner": true,
+    "show_progress": true,
+    "verbose_output": false,
+    "terminal_width": 80
+  },
+  "api": {
+    "enabled": false,
+    "host": "127.0.0.1",
+    "port": 8080,
+    "auth_required": true,
+    "api_key": null,
+    "cors_enabled": false,
+    "rate_limiting": true
+  },
+  "database": {
+    "enabled": false,
+    "type": "sqlite",
+    "host": "localhost",
+    "port": 5432,
+    "name": "bugbountypy.db",
+    "username": null,
+    "password": null,
+    "auto_backup": true
+  },
+  "integrations": {
+    "shodan": {
+      "enabled": false,
+      "api_key": null
+    },
+    "virustotal": {
+      "enabled": false,
+      "api_key": null
+    },
+    "censys": {
+      "enabled": false,
+      "api_id": null,
+      "api_secret": null
+    },
+    "github": {
+      "enabled": false,
+      "token": null
+    }
+  },
+  "experimental": {
+    "ai_analysis": false,
+    "machine_learning": false,
+    "auto_exploitation": false,
+    "cloud_scanning": false
+  }
+}
