@@ -1,0 +1,73 @@
+2025-10-26 19:24:15 - bugbountypy.system - INFO - [bugbounty_20251026_192415] Iniciando interface interativa do BugBountyPy
+2025-10-26 19:24:15 - bugbountypy.system - INFO - [bugbounty_20251026_192415] Iniciando BugBountyPy...
+2025-10-26 19:24:15 - bugbountypy.system - INFO - [bugbounty_20251026_192415] Sistema inicializado com sucesso
+2025-10-26 19:24:41 - bugbountypy.system - INFO - [bugbounty_20251026_192441] Iniciando interface interativa do BugBountyPy
+2025-10-26 19:24:41 - bugbountypy.system - INFO - [bugbounty_20251026_192441] Iniciando BugBountyPy...
+2025-10-26 19:24:41 - bugbountypy.system - INFO - [bugbounty_20251026_192441] Sistema inicializado com sucesso
+2025-10-26 19:29:20 - bugbountypy.system - INFO - [bugbounty_20251026_192920] Iniciando BugBountyPy...
+2025-10-26 19:29:20 - bugbountypy.system - INFO - [bugbounty_20251026_192920] Sistema inicializado com sucesso
+2025-10-26 19:29:29 - bugbountypy.system - INFO - [bugbounty_20251026_192929] Iniciando BugBountyPy...
+2025-10-26 19:29:29 - bugbountypy.system - INFO - [bugbounty_20251026_192929] Sistema inicializado com sucesso
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Iniciando BugBountyPy...
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Sistema inicializado com sucesso
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Iniciando scan scan_20251026_192935 para alvo: google.com
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Iniciando scan completo scan_20251026_192935 para google.com
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Executando fase: recon
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Iniciando fase de Reconnaissance
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Executando sublist3r para reconnaissance
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Executando dnscan para reconnaissance
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Executando knockpy para reconnaissance
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Reconnaissance concluído: 0 subdomínios, 0 endpoints encontrados
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Fase recon concluída com sucesso
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Scan scan_20251026_192935 concluído com sucesso
+2025-10-26 19:29:35 - bugbountypy.system - INFO - [bugbounty_20251026_192935] Scan scan_20251026_192935 concluído com sucesso
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Iniciando BugBountyPy...
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Sistema inicializado com sucesso
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Iniciando scan scan_20251026_193037 para alvo: pandapay.com.br
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Iniciando scan completo scan_20251026_193037 para pandapay.com.br
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Executando fase: recon
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Iniciando fase de Reconnaissance
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Executando sublist3r para reconnaissance
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Executando dnscan para reconnaissance
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Executando knockpy para reconnaissance
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Reconnaissance concluído: 0 subdomínios, 0 endpoints encontrados
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Fase recon concluída com sucesso
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Scan scan_20251026_193037 concluído com sucesso
+2025-10-26 19:30:37 - bugbountypy.system - INFO - [bugbounty_20251026_193037] Scan scan_20251026_193037 concluído com sucesso
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Iniciando BugBountyPy...
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Sistema inicializado com sucesso
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Iniciando scan scan_20251026_193052 para alvo: pandapay.com.br
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Iniciando scan completo scan_20251026_193052 para pandapay.com.br
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Executando fase: webscan
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Iniciando Web Scan Robusto
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] === INICIANDO SCAN COMPLETO ROBUSTO ===
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] URL Alvo: https://pandapay.com.br
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Opções: {'analise_tecnologias': True, 'analise_seguranca': True, 'scan_vulnerabilidades': True, 'enumeracao_diretorios': True, 'analise_formularios': True, 'verificacao_ssl': True, 'deteccao_subdominio': True, 'analise_robots_sitemap': True, 'verificacao_backups': True, 'scan_profundo': False}
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [1/10] Verificação inicial e coleta de informações básicas
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [2/10] Análise de tecnologias web (CMS, frameworks, versões)
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Iniciando análise completa de tecnologias para: https://pandapay.com.br
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [3/10] Análise de cabeçalhos de segurança e SSL/TLS
+2025-10-26 19:30:52 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [4/10] Análise de robots.txt e sitemap.xml
+2025-10-26 19:30:53 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [5/10] Enumeração de diretórios e arquivos sensíveis
+2025-10-26 19:30:53 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Iniciando scan completo para: https://pandapay.com.br
+2025-10-26 19:30:53 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Iniciando enumeração de diretórios em: https://pandapay.com.br
+2025-10-26 19:30:53 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Enumeração concluída. Encontrados: 128 diretórios
+2025-10-26 19:30:53 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Iniciando busca de arquivos sensíveis em: https://pandapay.com.br
+2025-10-26 19:30:53 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Busca de arquivos concluída. Encontrados: 119
+2025-10-26 19:30:53 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Scan completo finalizado em 0.89s
+2025-10-26 19:30:53 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [6/10] Verificação de arquivos de backup e configuração
+2025-10-26 19:30:58 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [7/10] Análise de formulários e parâmetros
+2025-10-26 19:30:58 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [8/10] Detecção de vulnerabilidades web (XSS, SQLi, etc.)
+2025-10-26 19:30:58 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Iniciando detecção de vulnerabilidades para: https://pandapay.com.br
+2025-10-26 19:31:00 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Detecção de vulnerabilidades concluída. Encontradas: 1
+2025-10-26 19:31:00 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [9/10] Detecção de subdomínios e virtual hosts
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] [10/10] Análise final e geração de relatório
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] === SCAN COMPLETO FINALIZADO EM 9.02s ===
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Vulnerabilidades encontradas: 1
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Nível de risco: BAIXO
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Relatório HTML salvo em: results\scan_20251026_193052\web_scan_report.html
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Relatório TXT salvo em: results\scan_20251026_193052\web_scan_report.txt
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Web Scan Robusto concluído: 1 vulnerabilidades, Score: 98/100, Risco: BAIXO
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Fase webscan concluída com sucesso
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Scan scan_20251026_193052 concluído com sucesso
+2025-10-26 19:31:01 - bugbountypy.system - INFO - [bugbounty_20251026_193052] Scan scan_20251026_193052 concluído com sucesso

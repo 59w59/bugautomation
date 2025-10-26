@@ -1,0 +1,13 @@
+{
+  "session_id": "bugbounty_20251026_192920",
+  "start_time": "2025-10-26T19:29:20.534533",
+  "end_time": null,
+  "target": null,
+  "scan_phases": [],
+  "tools_executed": [],
+  "total_vulnerabilities": 0,
+  "total_subdomains": 0,
+  "total_ports": 0,
+  "errors_count": 0,
+  "status": "running"
+}
